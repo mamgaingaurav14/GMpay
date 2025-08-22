@@ -1,0 +1,34 @@
+
+Database Tables 
+
+Users
+ (1) User_id(PK)
+ (2) User_name
+ (3) User_email
+ (4) User_phone_no
+ (5) User_hashed_password
+ (6) User_created_at : default currenttime
+ (7) User_updated_at : default currenttime
+
+ Admins
+ (1) Admin_id(PK)
+ (2) Admin_name
+ (3) Admin_email
+ (4) Admin_phone_no 
+ (5) Admin_hashed_password
+ (6) Admin_created_at : default currenttime
+ (7) Admin_updated_at : default currenttime
+
+ Wallets
+ (1) Wallet_id(PK)
+ (2) User_id (FK)
+ (3) Balance: default 1000
+ (4) Wallet_created_at : default currenttime
+ (5) Wallet_updated_at : default currenttime
+
+ Transactions
+ (1) Transaction_id(PK)
+ (2) User_id_sender   (FK)
+ (3) User_id_receiver (FK)
+ (4) Transaction_Amount
+ (5) Transaction_Status : default success 
